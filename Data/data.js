@@ -1,0 +1,218 @@
+export const posts = [
+    {
+        id: 1,
+        user: { name: "Maria Santos", avatar: "MS", course: "Eng. Software" },
+        group: "Cálculo II",
+        content: "Prova de Cálculo II - Prof. João - 2024.1",
+        subject: "Cálculo II",
+        type: "Prova",
+        semester: "2024.1",
+        professor: "Prof. João",
+        likes: 24,
+        comments: 8,
+        downloads: 156,
+        isPrivate: false,
+        timestamp: "2h atrás",
+    },
+    {
+        id: 2,
+        user: { name: "Maria Santos", avatar: "MS", course: "Eng. Software" },
+        group: "Cálculo II",
+        content: "Prova de Cálculo II - Prof. João - 2024.1",
+        subject: "Cálculo II",
+        type: "Prova",
+        semester: "2024.1",
+        professor: "Prof. João",
+        likes: 24,
+        comments: 8,
+        downloads: 156,
+        isPrivate: false,
+        timestamp: "2h atrás",
+    },
+    {
+        id: 3,
+        user: { name: "Maria Santos", avatar: "MS", course: "Eng. Software" },
+        group: "Cálculo II",
+        content: "Prova de Cálculo II - Prof. João - 2024.1",
+        subject: "Cálculo II",
+        type: "Prova",
+        semester: "2024.1",
+        professor: "Prof. João",
+        likes: 24,
+        comments: 8,
+        downloads: 156,
+        isPrivate: false,
+        timestamp: "2h atrás",
+    },
+];
+
+export const membrosDoGrupo = [
+    { id: '1', name: 'Carlos Silva', cargo: 'Admin', avatar: 'CS' },
+    { id: '2', name: 'Julia Mendes', cargo: 'Membro', avatar: 'JM' },
+    { id: '3', name: 'Pedro Alvares', cargo: 'Membro', avatar: 'PA' },
+];
+
+export const solicitacoes = [
+    { id: '7', name: 'Carlos Silva', cargo: 'Membro', avatar: 'CS' },
+    { id: '8', name: 'Julia Mendes', cargo: 'Membro', avatar: 'JM' },
+    { id: '9', name: 'Pedro Alvares', cargo: 'Membro', avatar: 'PA' },
+    { id: '10', name: 'Carlos Silva', cargo: 'Membro', avatar: 'CS' },
+    { id: '11', name: 'Julia Mendes', cargo: 'Membro', avatar: 'JM' },
+    { id: '12', name: 'Pedro Alvares', cargo: 'Membro', avatar: 'PA' },
+];
+
+export const todosOsGrupos = [
+    {
+        id: 7,
+        groupName: "Cálculo II - 2024.1",
+        description: "Grupo para compartilhar provas e listas de Cálculo II",
+        members: membrosDoGrupo,
+        post: posts,
+        isPrivate: true,
+        subject: "Cálculo II",
+        isAdmin: true,
+    },
+    {
+        id: 10,
+        groupName: "Cálculo II - 2024.1",
+        description: "Grupo para compartilhar provas e listas de Cálculo II",
+        members: membrosDoGrupo,
+        post: posts,
+        isPrivate: true,
+        subject: "Cálculo II",
+        isAdmin: false,
+    },
+];
+
+
+export const meusGrupos = [
+    {
+        id: 1,
+        groupName: "Cálculo II - 2024.1",
+        description: "Grupo para compartilhar provas e listas de Cálculo II",
+        members: 45,
+        isPrivate: true,
+        subject: "Cálculo II",
+    },
+    {
+        id: 2,
+        groupName: "Estruturas de Dados",
+        description: "Exercícios, projetos e materiais de ED",
+        members: 32,
+        isPrivate: false,
+        subject: "Estruturas de Dados",
+    },
+    {
+        id: 3,
+        groupName: "Algoritmos Avançados",
+        description: "Discussões e materiais sobre algoritmos complexos",
+        members: 28,
+        isPrivate: true,
+        subject: "Algoritmos",
+    },
+    {
+        id: 4,
+        groupName: "Banco de Dados - Prof. Ana",
+        description: "Materiais da disciplina de BD",
+        members: 52,
+        isPrivate: false,
+        subject: "Banco de Dados",
+    },
+    {
+        id: 5,
+        groupName: "Algoritmos não Avançados",
+        description: "Discussões e materiais sobre algoritmos complexos",
+        members: 28,
+        isPrivate: true,
+        subject: "Algoritmos",
+    },
+    {
+        id: 6,
+        groupName: "Banco de Memorias - Prof. Ana",
+        description: "Materiais da disciplina de BD",
+        members: 52,
+        isPrivate: false,
+        subject: "Banco de Dados",
+    },
+];
+
+export const descobrirGrupos = [
+    {
+        id: 7,
+        groupName: "Algoritmos não Avançados II",
+        description: "Discussões e materiais sobre algoritmos complexos",
+        members: 28,
+        isPrivate: true,
+        subject: "Algoritmos",
+    },
+    {
+        id: 8,
+        groupName: "Banco de Memorias II - Prof. Ana",
+        description: "Materiais da disciplina de BD",
+        members: 52,
+        isPrivate: false,
+        subject: "Banco de Dados",
+    },
+];
+
+
+export const postFeed = [
+  {
+    id: 1,
+    user: { name: "Maria Santos", avatar: "MS", course: "Eng. Software" },
+    group: "Cálculo II",
+    content: "Prova de Cálculo II - Prof. João - 2024.1",
+    subject: "Cálculo II",
+    type: "Prova",
+    semester: "2024.1",
+    professor: "Prof. João",
+    likes: 24,
+    comments: 8,
+    downloads: 156,
+    isPrivate: false,
+    timestamp: "2h atrás",
+  },
+  {
+    id: 2,
+    user: { name: "Pedro Lima", avatar: "PL", course: "Eng. Elétrica" },
+    group: "Estruturas de Dados",
+    content: "Lista de Exercícios - Estruturas de Dados",
+    subject: "Estruturas de Dados",
+    type: "Atividade",
+    semester: "2024.1",
+    professor: "Prof. Ana",
+    likes: 18,
+    comments: 5,
+    downloads: 89,
+    isPrivate: false,
+    timestamp: "5h atrás",
+  },
+  {
+    id: 3,
+    user: { name: "Ana Oliveira", avatar: "AO", course: "Eng. Software" },
+    group: "Sistemas Operacionais",
+    content: "Projeto Final - Sistemas Operacionais (Código Completo)",
+    subject: "Sistemas Operacionais",
+    type: "Projeto",
+    semester: "2023.2",
+    professor: "Prof. Carlos",
+    likes: 45,
+    comments: 12,
+    downloads: 234,
+    isPrivate: false,
+    timestamp: "1d atrás",
+  },
+];
+
+export const respostaBuscarGrupo = [
+    {
+        id: 7,
+        groupName: "Cálculo II - 2024.1",
+        description: "Grupo para compartilhar provas e listas de Cálculo II",
+        members: membrosDoGrupo,
+        post: posts,
+        isPrivate: true,
+        subject: "Cálculo II",
+        isAdmin: true,
+    },
+];
